@@ -4,7 +4,7 @@ import './App.css';
 import BookCard from './components/BookCard';
 import BookDetail from './components/BookDetail';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = import.meta.env.BACKEND_BASE_URL;
 
 const books = [
   { title: 'Dune', author: 'Frank Herbert', image: 'https://covers.openlibrary.org/b/id/15092781-L.jpg', pdf: `${API_BASE}/api/books/dune.pdf` },
